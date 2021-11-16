@@ -1,1 +1,1 @@
-`$ release-checklist Limbo limbo-ml/user limbo <rel-version> <next-version>`
+`$ release-checklist Limbo limbo-ml limbo-ml/user limbo <rel-version> <next-version>`
